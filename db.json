@@ -1,0 +1,164 @@
+{
+  "personnel": [
+    {
+      "id": "1",
+      "name": "สมชาย ใจดี",
+      "position": "หัวหน้าเวร",
+      "avatar": "👨‍✈️"
+    },
+    {
+      "id": "2",
+      "name": "สมหญิง รักงาน",
+      "position": "รองหัวหน้า",
+      "avatar": "👩‍✈️"
+    },
+    {
+      "id": "3",
+      "name": "วิชัย มานะ",
+      "position": "เจ้าหน้าที่",
+      "avatar": "👨‍💼"
+    },
+    {
+      "id": "4",
+      "name": "สุดา สวยงาม",
+      "position": "เจ้าหน้าที่",
+      "avatar": "👩‍💼"
+    },
+    {
+      "id": "5",
+      "name": "ประยุทธ ขยัน",
+      "position": "เจ้าหน้าที่",
+      "avatar": "👨‍🔧"
+    },
+    {
+      "id": "6",
+      "name": "มาลี ยิ้มแย้ม",
+      "position": "เจ้าหน้าที่",
+      "avatar": "👩‍🔧"
+    }
+  ],
+  "locations": [
+    {
+      "id": "8140",
+      "name": "จุดที่ 1",
+      "lat": 13.765141252643984,
+      "lng": 100.50659894943239,
+      "maxCapacity": 5
+    },
+    {
+      "id": "952f",
+      "name": "จุดที่ 2",
+      "lat": 13.762937265148677,
+      "lng": 100.50640046596529,
+      "maxCapacity": 5
+    },
+    {
+      "id": "ad90",
+      "name": "asd",
+      "lat": 13.96338867589134,
+      "lng": 100.59494018554689,
+      "maxCapacity": 5
+    },
+    {
+      "id": "b300",
+      "name": "รอยไถพัฒนา ฝากกดติดตามด้วยนะครับ",
+      "lat": 13.799407197552359,
+      "lng": 100.82839965820314,
+      "maxCapacity": 5
+    },
+    {
+      "id": "7c92",
+      "name": "test",
+      "lat": 15.019074989409148,
+      "lng": 99.90966796875001,
+      "maxCapacity": 5
+    },
+    {
+      "id": "e835",
+      "name": "adasdasd",
+      "lat": 15.199386048560008,
+      "lng": 100.65673828125001,
+      "maxCapacity": 5
+    },
+    {
+      "id": "dccf",
+      "name": "aaaaa",
+      "lat": 16.657243645360776,
+      "lng": 99.73388671875,
+      "maxCapacity": 5
+    },
+    {
+      "id": "cb7e",
+      "name": "จุดที่ 3",
+      "lat": 14.908148551327852,
+      "lng": 101.0732102394104,
+      "maxCapacity": 5
+    },
+    {
+      "name": "Gao",
+      "lat": 15.266860583569871,
+      "lng": 99.71391068742747,
+      "maxCapacity": 5,
+      "id": "t_ykci87kPU"
+    },
+    {
+      "name": "Gao test",
+      "lat": 14.914269401120894,
+      "lng": 102.14704830146565,
+      "maxCapacity": 5,
+      "id": "pMVKtEZBh8E"
+    },
+    {
+      "name": "Buta",
+      "lat": 16.859083112289415,
+      "lng": 103.08909849515942,
+      "maxCapacity": 5,
+      "id": "_9LZ9ARo5kQ"
+    },
+    {
+      "name": "Pukku",
+      "lat": 17.328441731726983,
+      "lng": 102.82957158288576,
+      "maxCapacity": 5,
+      "id": "UvnDEONbgaU"
+    }
+  ],
+  "locationPersonnel": [
+    {
+      "id": "72e8",
+      "locationId": "952f",
+      "personId": "2"
+    },
+    {
+      "id": "9fa5",
+      "personId": "1",
+      "locationId": "8140"
+    },
+    {
+      "id": "c679",
+      "personId": "1",
+      "locationId": "952f"
+    },
+    {
+      "id": "c8c3",
+      "personId": "2",
+      "locationId": "8140"
+    },
+    {
+      "personId": "1",
+      "locationId": "b300",
+      "id": "NUTpGIu69Gs"
+    },
+    {
+      "personId": "2",
+      "locationId": "b300",
+      "id": "BdF8ZDvPhCs"
+    },
+    {
+      "personId": "1",
+      "locationId": "8140",
+      "id": "QcCOC1QWDoc"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
